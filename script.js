@@ -1,5 +1,5 @@
 // 1. Typing Effect Logic
-const texts = ["Software Engineer", "Frontend Architect", "Backend Developer", "System Designer"];
+const texts = ["Flutter Developer", "Mobile App Engineer", "Dart Enthusiast", "Cross-Platform Creator"];
 let count = 0;
 let index = 0;
 let currentText = "";
@@ -106,4 +106,23 @@ window.addEventListener('load', () => {
             }, 800);
         }
     }, 1500);
+});
+
+// 3. Scroll Reveal Animations (Intersection Observer)
+const observerOptions = {
+    threshold: 0.1,
+    rootMargin: "0px 0px -50px 0px"
+};
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+        }
+    });
+}, observerOptions);
+
+document.addEventListener('DOMContentLoaded', () => {
+    const hiddenElements = document.querySelectorAll('.reveal');
+    hiddenElements.forEach((el) => observer.observe(el));
 });

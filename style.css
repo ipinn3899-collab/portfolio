@@ -43,18 +43,14 @@ body.light-mode {
 body { 
     font-family: 'Inter', sans-serif; 
     background-color: var(--bg-color); 
-    background-image: linear-gradient(rgba(4, 6, 13, 0.88), rgba(4, 6, 13, 0.88)), url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1920&auto=format&fit=crop');
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
     color: var(--text-main); 
     overflow-x: hidden; 
     line-height: 1.6;
-    transition: background-color 0.5s ease, color 0.5s ease, background-image 0.5s ease;
+    transition: background-color 0.5s ease, color 0.5s ease;
 }
 
 body.light-mode {
-    background-image: linear-gradient(rgba(241, 245, 249, 0.88), rgba(241, 245, 249, 0.88)), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1920&auto=format&fit=crop');
+    background-color: var(--bg-color);
 }
 
 /* Preloader Animation */
@@ -113,16 +109,35 @@ h1, h2, h3, .logo, .code-window, .btn { font-family: 'Fira Code', monospace; }
 
 /* Profile Pic Programmer Layout */
 .intro-wrapper { display: flex; align-items: center; gap: 3rem; margin-bottom: 1.5rem; }
+.profile-wrapper { position: relative; flex-shrink: 0; }
 .profile-pic {
-    width: 190px; height: 190px; border-radius: 14px;
+    width: 190px; height: 190px; border-radius: 50%;
     border: 3px solid var(--primary); padding: 6px;
     box-shadow: 0 0 25px var(--glass-border), inset 0 0 20px var(--glass-border);
     overflow: hidden; position: relative; background: var(--bg-color);
-    transition: all 0.5s ease; flex-shrink: 0;
+    transition: all 0.5s ease;
 }
-.profile-pic img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; border-radius: 8px; transition: transform 0.8s; filter: grayscale(15%); }
-.profile-pic:hover img { transform: scale(1.15) rotate(2deg); filter: grayscale(0%); }
+.profile-pic img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; border-radius: 50%; transition: transform 0.8s; filter: grayscale(15%); }
+.profile-pic:hover img { transform: scale(1.15); filter: grayscale(0%); }
 .profile-pic:hover { box-shadow: 0 0 40px var(--primary); border-color: var(--secondary); }
+
+/* Online Dot Indicator */
+.online-indicator {
+    position: absolute;
+    bottom: 15px; right: 15px;
+    width: 22px; height: 22px;
+    background-color: #27c93f;
+    border-radius: 50%;
+    border: 4px solid var(--card-bg);
+    box-shadow: 0 0 10px #27c93f;
+    animation: pulse-green 2s infinite;
+    z-index: 10;
+}
+@keyframes pulse-green {
+    0% { box-shadow: 0 0 0 0 rgba(39, 201, 63, 0.8); }
+    70% { box-shadow: 0 0 0 12px rgba(39, 201, 63, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(39, 201, 63, 0); }
+}
 
 /* Buttons */
 .btn {
@@ -238,5 +253,18 @@ body:not(.light-mode) .tag:hover { color: var(--bg-color); }
 .tool-btn:hover { background: var(--primary); color: #fff; transform: scale(1.15) rotate(5deg); box-shadow: 0 0 25px var(--primary); border-color: var(--primary); }
 body:not(.light-mode) .tool-btn:hover { color: var(--bg-color); }
 
-@media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; gap: 3rem; } .glitch { font-size: 3rem; } .intro-wrapper { flex-direction: column; align-items: flex-start; gap: 1.5rem; } .hero { justify-content: center; } .action-buttons { justify-content: flex-start; } }
+@media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; gap: 3rem; } .glitch { font-size: 3rem; } .intro-wrapper { flex-direction: column; align-items: center; text-align: center; gap: 1.5rem; } .hero { justify-content: center; } .action-buttons { justify-content: center; } }
 @media (max-width: 600px) { .glitch { font-size: 2.2rem; } .typewriter { font-size: 1.2rem; } .intro-wrapper { align-items: center; text-align: center; } .hero { text-align: center; } .action-buttons { flex-direction: column; align-items: center; justify-content: center; } .glass-card, .glass-section { padding: 2rem; } .nav-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; margin-top: 0.8rem; font-size: 0.9rem; } .glass-nav { flex-direction: column; padding: 1rem; } .hero { padding-top: 100px; } .floating-tools { right: 1rem; bottom: 1rem; transform: scale(0.85); transform-origin: bottom right; } }
+
+/* Scroll Reveal Animations */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    visibility: hidden;
+    transition: opacity 0.8s ease-out, transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0.8s;
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+    visibility: visible;
+}
