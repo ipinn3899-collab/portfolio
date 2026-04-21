@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Kafin Adzka | Dev Portfolio</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;600&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader Animation -->
+    <div id="preloader">
+        <div class="loader-terminal">
+            <span>sys.init("kafin_portfolio")...</span>
+            <span class="blinking-cursor">_</span>
+        </div>
+    </div>
+    <div id="grid-overlay"></div>
+
+    <nav class="glass-nav">
+        <div class="logo">&lt;KAFIN /&gt;</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content glass-card">
+                <div class="intro-wrapper">
+                    <div class="profile-pic">
+                        <!-- Foto Profil Lokal -->
+                        <img src="profile.jpg" alt="Foto Profil Kafin">
+                    </div>
+                    <div class="intro-text">
+                        <span class="greeting">System.out.println("Hello, World!"); I am</span>
+                        <h1 class="glitch" data-text="Mohammad Kafin Adzka">Mohammad Kafin Adzka</h1>
+                        <h2 class="typewriter"><span id="typed-text"></span><span class="cursor">&nbsp;</span></h2>
+                    </div>
+                </div>
+                <p class="bio">I write clean code, architectures, and efficient algorithms to build awesome web applications. Welcome to my digital workspace.</p>
+                
+                <div class="action-buttons">
+                    <a href="#projects" class="btn btn-primary pulse-anim">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                        View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="glass-section">
+            <h2><span class="highlight">01.</span> Tentang Saya</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Halo! Saya adalah <strong>Mohammad Kafin Adzka</strong>, seorang Software Engineer yang sangat antusias dengan dunia teknologi perangkat lunak. Saya merancang sistem, memecahkan masalah logika algoritma, dan membangun aplikasi yang efisien dari sisi <em>Frontend</em> hingga <em>Backend</em>.</p>
+                    <p>Fokus utama saya adalah menciptakan kode yang bersih (<em>Clean Code</em>), arsitektur yang mudah diskalakan, dan antarmuka dengan performa tinggi. Selain memprogram, saya senang bereksperimen dengan inovasi UI/UX serta mempelajari hal baru.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>10K+</h3>
+                            <p>Lines of Code</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>~0</h3>
+                            <p>Syntax Error</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100%</h3>
+                            <p>Dedication</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- IDE Window -->
+                <div class="code-window">
+                    <div class="window-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="title">kafin.json</span>
+                    </div>
+                    <pre><code>{
+  "name": "Mohammad Kafin Adzka",
+  "role": "Software Developer",
+  "ide": "VS Code",
+  "skills": [
+     "Problem Solving",
+     "System Architecture",
+     "Code Artisan"
+  ],
+  "status": "Compiling..."
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Web Kodingan Explanation -->
+        <section id="portfolio-explain" class="glass-section" style="margin-top: -3rem;">
+            <h2><span class="highlight">01.5.</span> Web Kodingan Saya</h2>
+            <div class="about-text">
+                <p>Website ini bukan sekadar portfolio biasa, melainkan representasi langsung dari kemampuan desain dan arsitektur kode saya. Web ini dibangun <strong>dari nol menggunakan struktur murni tanpa library UI pihak ketiga yang berat</strong>, memperlihatkan pemahaman mendalam tentang ekosistem DOM, fleksibilitas CSS, dan JavaScript murni.</p>
+                <p>Setiap elemen pada halaman ini, mulai dari navigasi <em>Glassmorphism</em>, transisi tema terang/gelap yang mulus, hingga interaksi antar elemen, dirancang dengan filosofi <strong>Clean Code</strong> dan <strong>High Performance</strong>. Saya sangat fokus pada efisiensi <em>rendering</em> sehingga siapapun yang mengunjungi web ini dapat menikmati navigasi yang instan, responsif, dan stabil, baik dari komputer mapun ponsel.</p>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="glass-section">
+            <h2><span class="highlight">02.</span> Hasil Pengerjaan Projek</h2>
+            <p class="section-subtitle">Berikut adalah beberapa hasil pengerjaan projek teknologi dan sistem yang telah saya selesaikan.</p>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=600&auto=format&fit=crop" alt="Dashboard Analytics">
+                    </div>
+                    <div class="project-content">
+                        <h3>Analytics Pro Dashboard</h3>
+                        <p>Aplikasi dashboard cerdas untuk pemantauan data secara real-time. Dilengkapi dengan grafik interaktif tingkat tinggi dan export data otomatis.</p>
+                        <div class="tags">
+                            <span class="tag">React.js</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Chart.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;">Demo Live</a>
+                            <a href="#" class="primary-icon"><svg viewBox="0 0 24 24" width="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=600&auto=format&fit=crop" alt="E-Commerce API">
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Backend API</h3>
+                        <p>Arsitektur RESTful API yang aman dan powerful. Integrasi keamanan JWT, redis cache, serta skema database relasional yang saling terhubung.</p>
+                        <div class="tags">
+                            <span class="tag">Express.js</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Redis Cache</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;">Dokumentasi API</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=600&auto=format&fit=crop" alt="Portfolio Website">
+                    </div>
+                    <div class="project-content">
+                        <h3>Interactive Web Portfolio</h3>
+                        <p>Website portfolio ultra-responsif yang dibangun dari nol dengan murni HTML, CSS & Javascript. Menggunakan fitur Canvas 2D untuk desain interaktif.</p>
+                        <div class="tags">
+                            <span class="tag">Pure HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JS Canvas</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-outline" style="padding: 0.5rem 1rem;">Repository Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Skills -->
+        <section id="skills" class="glass-section">
+            <h2><span class="highlight">03.</span> Tech Stack Arsenal</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="tags">
+                        <span class="tag">HTML5 / CSS3</span>
+                        <span class="tag">JavaScript (ES6+)</span>
+                        <span class="tag">React.js</span>
+                        <span class="tag">Tailwind CSS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="tags">
+                        <span class="tag">Node.js / Express</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">RESTful APIs</span>
+                        <span class="tag">PostgreSQL / SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Infra</h3>
+                    <div class="tags">
+                        <span class="tag">Git & GitHub</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">Linux / Bash</span>
+                        <span class="tag">AWS Cloud</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reach Out -->
+        <section id="contact" class="glass-section contact-center">
+             <h2><span class="highlight">04.</span> Open for Collab!</h2>
+             <p>Tertarik untuk membangun sistem canggih bersama, atau sekadar ingin menyapa? Jangan ragu hubungi saya.</p>
+             <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                 <button id="direct-email" class="btn btn-primary pulse-anim" title="Salin Email">
+                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                     kafin.adzka@example.com
+                 </button>
+                 <a href="https://wa.me/6283147884258" class="btn btn-secondary pulse-anim" title="Hubungi via WhatsApp">
+                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                     083147884258
+                 </a>
+             </div>
+        </section>
+    </main>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-tools">
+        <!-- THEME Dark / Light Mode -->
+        <button class="tool-btn" id="theme-mode-btn" title="Ubah Mode (Terang / Gelap)">
+            <!-- Sun Icon (Default shown in Dark Mode) -->
+            <svg id="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:block;"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+            <!-- Moon Icon -->
+            <svg id="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+
+
+        <!-- Scroll to Top -->
+        <button class="tool-btn" id="scroll-top" title="Kembali ke Atas">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
